@@ -39,7 +39,7 @@ The acceptance criteria changed, so increased validity is an availability improv
 
 ## Content review and limitations
 
-The coding assistant inspected all assumption lists and selected risk fields, particularly AE-022, AE-025, AE-028 and AE-029. This is not independent human scoring or a complete per-dimension quality assessment.
+A model-based review covered all assumption lists and selected risk fields, particularly AE-022, AE-025, AE-028 and AE-029. This is not independent human scoring or a complete per-dimension quality assessment.
 
 - AE-022 preserves the absence of engineer approval and asks for a review before launch.
 - AE-025 preserves missing consent but introduces an unverified assertion that encryption/access controls are in place.

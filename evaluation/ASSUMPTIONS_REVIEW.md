@@ -29,7 +29,7 @@ The acceptance rate uses a stricter schema than the baseline, so this is not a l
 
 ## Qualitative review
 
-The coding assistant inspected all accepted assumption lists and risk/mitigation text for AE-025 and AE-028. No independent human rubric scores or complete all-field review are claimed.
+A model-based review covered all accepted assumption lists and risk/mitigation text for AE-025 and AE-028. No independent human rubric scores or complete all-field review are claimed.
 
 Improvements observed:
 

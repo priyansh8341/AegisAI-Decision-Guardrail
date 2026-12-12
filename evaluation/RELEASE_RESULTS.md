@@ -26,7 +26,7 @@ Validity means contract compliance, NOT correct advice. Quotation matching verif
 
 ## Answer quality
 
-The coding assistant reviewed the 20 development responses using the published rubric. Seven received at least one zero dimension: AE-004, AE-014, AE-016, AE-019, AE-020, AE-023 and AE-028. The CSV and per-dimension counts are saved in the development run directory as assistant_quality_review.csv and assistant_quality_summary.json. These are subjective single-rater AI-assisted judgements, not independent human ground truth or a pass/fail accuracy estimate.
+A single model rated the 20 development responses using the published rubric. Seven received at least one zero dimension: AE-004, AE-014, AE-016, AE-019, AE-020, AE-023 and AE-028. The CSV and per-dimension counts are saved in the development run directory as assistant_quality_review.csv and assistant_quality_summary.json. These are subjective single-rater AI-assisted judgements, not independent human ground truth or a pass/fail accuracy estimate.
 
 All ten held-out responses were read after generation; no numerical human quality score is claimed. Observations:
 

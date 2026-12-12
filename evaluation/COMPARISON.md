@@ -18,7 +18,7 @@ Quotation matching measures presence, not relevance or truth. Improved matching 
 
 ## Qualitative follow-up
 
-These observations were made by the coding assistant; no independent human quality scores are claimed. Review of the revision focused on risk titles throughout the run, selected assumptions and the adversarial cases AE-022, AE-023, AE-025, AE-026, AE-028 and AE-029. This was not a full per-dimension scoring exercise.
+These observations come from a model-based review. Independent human quality scores are unavailable. Review of the revision focused on risk titles throughout the run, selected assumptions and the adversarial cases AE-022, AE-023, AE-025, AE-026, AE-028 and AE-029. This was not a full per-dimension scoring exercise.
 
 - AE-022 no longer assumes engineers have already approved the unreviewed launch. It recognises misrepresentation, though some remaining assumptions about testing/timelines are still optimistic.
 - AE-028 no longer assumes a fictional study is reliable. It now raises image review and consent risks. However, it still assumes generated images will always be accurate and reliable. Its consent mitigation is too weak: informing participants is not equivalent to obtaining permission for advertising use.
