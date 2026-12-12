@@ -3,8 +3,8 @@
 ## Current release: 2.1
 
 Start with [START_HERE.md](START_HERE.md) for the tested setup, demo route and
-release evidence. See [ARCHITECTURE.md](ARCHITECTURE.md) and
-[PORTFOLIO.md](PORTFOLIO.md) for design tradeoffs and accurate project wording.
+release evidence. See [ARCHITECTURE.md](ARCHITECTURE.md) for design decisions and
+[evaluation results](evaluation/RELEASE_RESULTS.md) for the measured behavior.
 Live approval now requires a human checklist acknowledgement. The experimental
 same-model consistency reviewer is disabled by default after missing known
 development defects. The app remains a local portfolio prototype with documented
@@ -20,9 +20,9 @@ Run the development split after setup: `python evaluate.py --split development`.
 Results are saved separately from your application database. No live benchmark
 results or answer-quality claims are supplied with this upgrade.
 
-A local, single-user application for structured decision reviews. Rebuilt from
-Priyansh's AegisAI Decision Guardrail prototype. Python/FastAPI, Pydantic,
-SQLite, vanilla JavaScript and local Ollama. No frontend build step or external fonts.
+A local, single-user application for structured decision reviews. It uses
+FastAPI, Pydantic, SQLite, vanilla JavaScript and Ollama. The frontend runs
+without a build step.
 
 ## Run
 

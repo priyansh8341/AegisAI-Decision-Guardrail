@@ -41,7 +41,7 @@ The lock records this machine's tested environment, including test dependencies.
 - evaluation/runs/20261021T123220094566Z/assistant_quality_review.csv: single-rater AI-assisted review of 20 development answers; not independent human labels.
 - evaluation/README.md: dataset, rubric, reproduction commands and historical experiments.
 - ARCHITECTURE.md: implementation and tradeoffs.
-- PORTFOLIO.md: accurate project description and interview talking points.
+- [Architecture](ARCHITECTURE.md): validation, scoring and review flow.
 
 ## Checks
 
